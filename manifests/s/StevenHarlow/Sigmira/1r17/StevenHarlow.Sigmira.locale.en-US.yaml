@@ -1,5 +1,4 @@
-# Created using wingetcreate 1.5.1.0
-# yaml-language-server: $schema=https://aka.ms/winget-manifest.defaultLocale.1.5.0.schema.json
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.defaultLocale.1.28.0.schema.json
 
 PackageIdentifier: StevenHarlow.Sigmira
 PackageVersion: 1r17
@@ -11,14 +10,14 @@ PackageName: Sigmira
 PackageUrl: https://www.saharlow.com/technology/sigmira/
 License: Freeware
 Copyright: Copyright 2016, 2020, 2021 Steven A. Harlow
-ShortDescription: Software Defined Radio application offering real-time wideband spectrographic, waterfall, and phase plane displays
+ShortDescription: Software Defined Radio application offering real-time wideband spectrographic, waterfall, and phase plane displays.
 Description: Software Defined Radio (SDR) application offering real-time wideband spectrographic, waterfall, and phase plane displays. It also demodulates various military, utility, commercial, and ham radio signals.
 Moniker: sigmira
 Tags:
-- SDR
-- radio
-- spectrographic
-- signal
-- demodulation
+- sdr
+- wideband-spectrographic
+- radio-signals
+- radio-signal-demodulation
+- radiosignaldemodulation
 ManifestType: defaultLocale
-ManifestVersion: 1.5.0
+ManifestVersion: 1.28.0
