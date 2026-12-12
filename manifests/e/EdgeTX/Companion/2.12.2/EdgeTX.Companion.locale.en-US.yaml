@@ -12,18 +12,21 @@ PackageUrl: https://github.com/EdgeTX/edgetx/releases/download/v2.9.4/edgetx-cpn
 License: GPL-2.0
 LicenseUrl: https://github.com/EdgeTX/edgetx/blob/HEAD/LICENSE
 Copyright: Copyright (c) 2021-2024 EdgeTX
-ShortDescription: The cutting edge open-source firmware for your R/C radio
+ShortDescription: The cutting edge open-source firmware for your R/C radio.
 Description: EdgeTX is the cutting edge of OpenTX. It is the place where innovative ideas and cutting-edge features are developed and field-tested by the enthusiasts of our hobby. EdgeTX is a community project – ideas from the community, developed by the community, and enjoyed by the community! The community will always have a say in what EdgeTX is and what EdgeTX will be in the future. Without community feedback and involvement EdgeTX cannot exist.
 Tags:
 - fpv-racing
 - hacktoberfest
-- radio
-- rc
+- ham-radio
+- amateur-radio
+- rc-radio
+- stm32h7
+- jumper-radios
+- flysky-radios
 ReleaseNotes: |-
   We are pleased to offer EdgeTX "Queen Anne's Revenge" v2.12.2, the second maintenance release for 2.12, and is recommended for anyone who is already on 2.12.x.
   Note
   As with any firmware update, please ensure you back up your model and radio settings before updating, fully bench-test your models after updating, and report any issues you encounter.
-  For MacOS users, Companion is now only compiled for MacOS 12 and above. Stay with v2.10.5 or earlier if you need support for an older version of MacOS.
   Migration Information
   - If you have an old OpenTX Companion (.otx) file you need to convert or open, you will need to use EdgeTX Companion v2.10 or earlier.
   - If you wish to upgrade from OpenTX 2.3 or EdgeTX 2.4/2.5, you must use either EdgeTX v2.8.x firmware or EdgeTX Companion v2.10.x.
