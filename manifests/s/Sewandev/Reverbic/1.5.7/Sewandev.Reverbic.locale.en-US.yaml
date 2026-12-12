@@ -13,11 +13,11 @@ Description: |-
   radio stations, control Spotify remotely, and enjoy a floating Now Playing overlay
   while gaming — all from the command line.
 Tags:
-  - radio
+  - internet-radio
   - spotify
   - tui
   - terminal
-  - audio
+  - online-audio
 ReleaseNotesUrl: https://github.com/sewandev/Reverbic/releases/tag/v1.5.7
 ManifestType: defaultLocale
-ManifestVersion: 1.6.0
+ManifestVersion: 1.28.0
