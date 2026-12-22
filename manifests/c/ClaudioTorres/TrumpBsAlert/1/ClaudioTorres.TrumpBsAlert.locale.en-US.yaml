@@ -1,0 +1,27 @@
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.defaultLocale.1.28.0.schema.json
+
+PackageIdentifier: ClaudioTorres.TrumpBsAlert
+PackageVersion: "1"
+PackageLocale: en-US
+Publisher: Claudio Torres
+PackageName: TrumpBsAlert
+PackageUrl: https://github.com/claudioctorres/trump-bs-alert
+License: MIT
+LicenseUrl: https://raw.githubusercontent.com/claudioctorres/trump-bs-alert/refs/heads/main/LICENSE
+ShortDescription: A lightweight app that monitors exchange rates and fires an intrusive, looping alert the moment the rate crosses a user-defined threshold, often triggered by erratic political statements from abroad, before their accounts feel it.
+Description: |
+  A lightweight Windows desktop app that monitors exchange rates and fires an intrusive, sound-looping alert when the rate crosses a user-defined threshold.
+
+  Built primarily for Brazilians who need to know the moment USD/BRL spikes — often triggered by erratic political statements from abroad — before their accounts feel it. The app is also in Portuguese only. However, the app can also handle other exchange rates as well.
+Moniker: trumpbsalert
+Tags:
+- exchange-rates
+- trump-bs-alert
+- anti-trump
+- brazil
+- portuguese-language-app
+- awesomeapi
+- frankfurter-api
+- threshold-alarm
+ManifestType: defaultLocale
+ManifestVersion: 1.28.0

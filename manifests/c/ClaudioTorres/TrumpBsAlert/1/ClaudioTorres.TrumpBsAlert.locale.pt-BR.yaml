@@ -1,0 +1,24 @@
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.locale.1.28.0.schema.json
+
+PackageIdentifier: ClaudioTorres.TrumpBsAlert
+PackageVersion: "1"
+PackageLocale: pt-BR
+Description: |
+  Um aplicativo leve para desktop do Windows que monitora as taxas de câmbio e emite um alerta intrusivo, com som em loop, quando a taxa ultrapassa um limite definido pelo usuário.
+
+  Criado para brasileiros que precisam saber no momento em que o câmbio USD/BRL dispara — muitas vezes devido a declarações políticas imprevisíveis vindas do exterior — antes que sua conta bancária seja afetada.
+Tags:
+- taxas-de-câmbio
+- trump-bs-alert
+- anti-trump
+- anti-donald-trump
+- anti-donald-j-trump
+- antidonaldtrump
+- antidonaldjtrump
+- brasil
+- aplicativo-em-português
+- awesomeapi
+- frankfurter-api
+- alarme-para-limites
+ManifestType: locale
+ManifestVersion: 1.28.0
