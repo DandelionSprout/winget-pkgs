@@ -36,6 +36,12 @@ configuration:
               - isActivitySender:
                   user: russellbanks
                   issueAuthor: False
+              - isActivitySender:
+                  user: taras-janea
+                  issueAuthor: False
+              - isActivitySender:
+                  user: GrischaE1
+                  issueAuthor: False
         then:
           # If the payload is an issue_Comment or a Pull_Request_Review_Comment
           - if:
@@ -355,6 +361,14 @@ configuration:
                 then:
                   - addLabel:
                       label: Needs-Manual-Merge
+              # Needs-Manual-Review
+              - if:
+                  - commentContains:
+                      pattern: '(?in)\[Policy\]\s+Needs[\s-]Manual[\s-]Review'
+                      isRegex: True
+                then:
+                  - addLabel:
+                      label: Needs-Manual-Review
               # Needs-Review
               - if:
                   - commentContains:
@@ -363,6 +377,14 @@ configuration:
                 then:
                   - addLabel:
                       label: Needs-Review
+              # No-Recent-Activity
+              - if:
+                  - commentContains:
+                      pattern: '(?in)\[Policy\]\s+No[\s-]Recent[\s-]Activity'
+                      isRegex: True
+                then:
+                  - addLabel:
+                      label: No-Recent-Activity
               # Network-Blocker
               - if:
                   - commentContains:
@@ -585,6 +607,8 @@ configuration:
                       label: Needs-CLA
                   - removeLabel:
                       label: Needs-Manual-Merge
+                  - removeLabel:
+                      label: Needs-Manual-Review
                   - removeLabel:
                       label: Needs-Review
                   - removeLabel:
